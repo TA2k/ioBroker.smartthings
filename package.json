@@ -31,7 +31,7 @@
     "@alcalzone/release-script-plugin-manual-review": "^4.0.0",
     "@eslint/eslintrc": "^3.3.3",
     "@eslint/js": "^9.39.2",
-    "@iobroker/testing": "^5.2.2",
+    "@iobroker/testing": "^6.3.4",
     "eslint": "^9.39.2",
     "globals": "^17.2.0",
     "typescript": "~5.9.3"
